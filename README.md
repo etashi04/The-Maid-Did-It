@@ -6,7 +6,6 @@ Steam판 **Mystery Adventure The Maid Did It** 비공식 한국어 패치 저장
 
 [Steam 공식 상점](https://store.steampowered.com/app/4087550/)
 
-## 스크린샷
 
 ![한국어 타이틀 화면](assets/screenshots/01-title.jpg)
 
