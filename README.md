@@ -2,7 +2,7 @@
 
 Steam판 **Mystery Adventure The Maid Did It** 비공식 한국어 패치 저장소입니다.
 
-준비 중인 패치 버전은 `v1.0.0`이며 Steam 앱 ID `4087550`, 게임 빌드 `27028416`, Windows x64를 지원합니다.
+현재 패치 버전은 `v1.0.0`이며 Steam 앱 ID `4087550`, 게임 빌드 `27028416`, Windows x64를 지원합니다.
 
 [Steam 공식 상점](https://store.steampowered.com/app/4087550/)
 
@@ -15,7 +15,7 @@ Steam판 **Mystery Adventure The Maid Did It** 비공식 한국어 패치 저장
 
 ## 배포본
 
-[릴리즈](https://github.com/etashi04/The-Maid-Did-It/releases)에 다음 파일을 초안으로 준비합니다.
+[릴리즈](https://github.com/etashi04/The-Maid-Did-It/releases)에서 다음 파일을 내려받을 수 있습니다.
 
 - `TheMaidDidIt_Korean_Patch_v1.0.0.zip`: GUI 설치기를 통한 자동 설치·원본 복구
 - `TheMaidDidIt_Korean_Patch_Manual_v1.0.0.7z`: 게임 실행 파일이 있는 폴더에 직접 복사
